@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T08:14:13.650532+00:00",
+  "generatedAt": "2026-12-24T16:06:06.022538+00:00",
   "validityMonths": 12,
   "renewalWindows": [
     30,
@@ -10,8 +10,8 @@
   "compliant": 0,
   "nonCompliant": 49,
   "nonComplianceReasons": {
-    "lapsedAtLeastOne": 0,
-    "missingAtLeastOne": 49
+    "lapsedAtLeastOne": 2,
+    "missingAtLeastOne": 47
   },
   "renewalsDue": {
     "30": 0,
@@ -28,8 +28,8 @@
     {
       "id": "677ffb2ea3382395b80d75fc",
       "label": "Onboarding",
-      "compliant": 2,
-      "lapsed": 0,
+      "compliant": 0,
+      "lapsed": 2,
       "missing": 47
     }
   ]
